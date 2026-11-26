@@ -29,9 +29,17 @@ body {
 .main {
     margin-left: 5dvh;
     margin-right: 5dvh;
-    background-image: url("../../Assets/Images/debug_wallpaper.jpg");
-    background-size: cover;
 	overflow: hidden;
+}
+
+#fond_ecran_anime {
+	position: fixed;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	z-index: -1;
+	display: block;
+	border: none;
 }
 
 
